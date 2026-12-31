@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="flash_auto">FLASH OTOMATIS</string>
+    <string name="flash_on">FLASH NYALA</string>
+    <string name="flash_off">FLASH MATI</string>
+    <string name="focus">FOKUS</string>
+    <string name="saved_photo">TERSIMPAN DI GALERI</string>
+    <string name="ratio">RASIO %1$s</string>
+    <string name="photo_mode">MODE FOTO</string>
+    <string name="video_mode">MODE VIDEO</string>
+    <string name="day">SIANG</string>
+    <string name="night">MALAM</string>
+    <string name="day_effect">EFEK SIANG</string>
+    <string name="night_effect">EFEK MALAM</string>
+    <string name="front_camera">KAMERA DEPAN</string>
+    <string name="back_camera">KAMERA BELAKANG</string>
+    <string name="developing">MEMPROSES...</string>
+    <string name="recording_failed">GAGAL MEREKAM</string>
+    <string name="video_saved">VIDEO TERSIMPAN</string>
+    <string name="save_failed">GAGAL MENYIMPAN</string>
+    <string name="a11y_photo">Foto</string>
+    <string name="a11y_video">Video</string>
+    <string name="a11y_day_night">Ganti siang atau malam</string>
+    <string name="a11y_ratio">Ganti rasio foto</string>
+    <string name="a11y_shutter">Jepret atau rekam</string>
+    <string name="a11y_flip">Ganti kamera</string>
+    <string name="a11y_gallery">Galeri</string>
+    <string name="a11y_zoom_out">Perkecil</string>
+    <string name="a11y_zoom_in">Perbesar</string>
+    <string name="a11y_zoom">Zoom W-T</string>
+    <string name="a11y_preview">Pratinjau kamera dengan efek film</string>
+    <string name="settings">PENGATURAN</string>
+    <string name="set_ratio">Rasio foto</string>
+    <string name="set_effect">Efek</string>
+    <string name="set_language">Bahasa</string>
+    <string name="language_system">Ikuti HP</string>
+    <string name="close">TUTUP</string>
+    <string name="a11y_settings">Pengaturan</string>
+    <string name="set_exposure">Eksposur</string>
+    <string name="set_hud">Info di layar</string>
+    <string name="auto">AUTO</string>
+    <string name="auto_effect">EFEK OTOMATIS</string>
+</resources>

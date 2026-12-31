@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="flash_auto">フラッシュ自動</string>
+    <string name="flash_on">フラッシュON</string>
+    <string name="flash_off">フラッシュOFF</string>
+    <string name="focus">フォーカス</string>
+    <string name="saved_photo">ギャラリーに保存しました</string>
+    <string name="ratio">比率 %1$s</string>
+    <string name="photo_mode">写真モード</string>
+    <string name="video_mode">ビデオモード</string>
+    <string name="day">昼</string>
+    <string name="night">夜</string>
+    <string name="day_effect">昼エフェクト</string>
+    <string name="night_effect">夜エフェクト</string>
+    <string name="front_camera">インカメラ</string>
+    <string name="back_camera">アウトカメラ</string>
+    <string name="developing">現像中...</string>
+    <string name="recording_failed">録画に失敗しました</string>
+    <string name="video_saved">ビデオを保存しました</string>
+    <string name="save_failed">保存に失敗しました</string>
+    <string name="a11y_photo">写真</string>
+    <string name="a11y_video">ビデオ</string>
+    <string name="a11y_day_night">昼と夜を切り替え</string>
+    <string name="a11y_ratio">アスペクト比を変更</string>
+    <string name="a11y_shutter">撮影または録画</string>
+    <string name="a11y_flip">カメラを切り替え</string>
+    <string name="a11y_gallery">ギャラリー</string>
+    <string name="a11y_zoom_out">ズームアウト</string>
+    <string name="a11y_zoom_in">ズームイン</string>
+    <string name="a11y_zoom">ズーム W-T</string>
+    <string name="a11y_preview">フィルム効果付きカメラプレビュー</string>
+    <string name="settings">設定</string>
+    <string name="set_ratio">アスペクト比</string>
+    <string name="set_effect">エフェクト</string>
+    <string name="set_language">言語</string>
+    <string name="language_system">端末の設定</string>
+    <string name="close">閉じる</string>
+    <string name="a11y_settings">設定</string>
+    <string name="set_exposure">露出</string>
+    <string name="set_hud">画面の情報</string>
+    <string name="auto">AUTO</string>
+    <string name="auto_effect">エフェクト自動</string>
+</resources>
